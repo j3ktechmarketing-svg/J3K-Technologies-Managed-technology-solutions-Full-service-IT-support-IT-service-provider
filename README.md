@@ -60,7 +60,3 @@ Reasons to partner with us:
 - Flexible, scalable, and cost-effective IT solutions
 
 Choose J3K Technologies as your trusted IT service provider. With our managed technology solutions and full-service IT support, we help businesses reduce downtime, strengthen security, and achieve long-term growth. Contact us today to get a customized IT solution designed for your business needs.
-
----
-
-This repository provides documentation, case studies, and resources to showcase how our services empower organizations to streamline IT operations and achieve sustainable growth.
